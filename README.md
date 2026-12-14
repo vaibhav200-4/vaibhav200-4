@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" width="100%" alt="Vaibhav Soni"/>
+  <img src="redesigned_banner.svg" width="100%" alt="Vaibhav Soni"/>
 </p>
 
 <p align="center">
